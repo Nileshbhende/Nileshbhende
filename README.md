@@ -4,7 +4,7 @@
 - 🌱 I’m currently learning **React, Java, and Spring Boot**
 - 💬 Ask me about **web development, APIs, networking, and Java projects**
 - ⚡ Fun fact: My social skills are in binary 😄
-- 📫 Reach me at: **nileshbhende123@gmail.com**
+- 📫 Reach me at: **bhendenilesh123@gmail.com**
 
 ---
 
